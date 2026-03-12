@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1770560845 source:c:\users\manos\onedrive\documentos\c++\project1\main.cpp
+	<iostream>
+	<algorithm>
+	<bits/stdc++.h>
+
